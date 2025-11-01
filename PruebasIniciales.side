@@ -1,0 +1,203 @@
+{
+  "id": "0782b12d-f6b4-4ae0-b9e2-faf014e43978",
+  "version": "2.0",
+  "name": "PruebasIniciales",
+  "url": "https://demoqa.com/",
+  "tests": [{
+    "id": "919104a1-4da3-48b7-8d80-a0ebfbf0c9d0",
+    "name": "Test1",
+    "commands": [{
+      "id": "137c62f7-9b06-42b5-b1b5-8f92d2ee9070",
+      "comment": "",
+      "command": "open",
+      "target": "/index.html",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ce711d37-057b-4c60-8db0-6fa939c925ff",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "781x822",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d49521a8-506c-431a-9ff1-f122f4c47c9d",
+      "comment": "",
+      "command": "click",
+      "target": "id=nombre",
+      "targets": [
+        ["id=nombre", "id"],
+        ["name=nombre", "name"],
+        ["css=#nombre", "css:finder"],
+        ["xpath=//input[@id='nombre']", "xpath:attributes"],
+        ["xpath=//form[@id='myForm']/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6a7e5e59-012a-4b50-8a50-e346046343dc",
+      "comment": "",
+      "command": "type",
+      "target": "nombre",
+      "targets": [],
+      "value": "Priscila"
+    }, {
+      "id": "3ce7b8df-c576-4f0b-bc21-35666ba61d75",
+      "comment": "",
+      "command": "type",
+      "target": "//input[@type='tel']",
+      "targets": [],
+      "value": "123456789"
+    }]
+  }, {
+    "id": "ed512a0c-887b-4c8e-b706-de07eda0815d",
+    "name": "Test2",
+    "commands": [{
+      "id": "8c19d722-12c8-45d9-825a-791568ced146",
+      "comment": "",
+      "command": "click",
+      "target": "css=.card:nth-child(1) svg",
+      "targets": [
+        ["css=.card:nth-child(1) svg", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "25f51954-f621-439c-a108-0e7ba3070fa6",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,1193.5999755859375)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6af74b5b-c672-4696-b0a7-81b37b38570d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.element-group:nth-child(2) .header-wrapper",
+      "targets": [
+        ["css=.element-group:nth-child(2) .header-wrapper", "css:finder"],
+        ["xpath=//div[@id='app']/div/div/div/div/div/div/div[2]/span/div", "xpath:idRelative"],
+        ["xpath=//div[2]/span/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c18854d6-aa4a-4acb-9950-a043c2eebe11",
+      "comment": "",
+      "command": "click",
+      "target": "css=.element-group:nth-child(1) .header-wrapper",
+      "targets": [
+        ["css=.element-group:nth-child(1) .header-wrapper", "css:finder"],
+        ["xpath=//div[@id='app']/div/div/div/div/div/div/div/span/div", "xpath:idRelative"],
+        ["xpath=//span/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c99f40fa-bda4-42ba-b969-c58f46ccb003",
+      "comment": "",
+      "command": "click",
+      "target": "css=.show #item-0 > .text",
+      "targets": [
+        ["css=.show #item-0 > .text", "css:finder"],
+        ["xpath=//li[@id='item-0']/span", "xpath:idRelative"],
+        ["xpath=//li/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Text Box')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "7d87a4b9-ff6d-401c-874f-37a20a7d344a",
+      "comment": "",
+      "command": "click",
+      "target": "id=userName",
+      "targets": [
+        ["id=userName", "id"],
+        ["css=#userName", "css:finder"],
+        ["xpath=//input[@id='userName']", "xpath:attributes"],
+        ["xpath=//div[@id='userName-wrapper']/div[2]/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "43492a30-0df3-40ea-826a-ebf52c54a0d5",
+      "comment": "",
+      "command": "type",
+      "target": "id=userName",
+      "targets": [
+        ["id=userName", "id"],
+        ["css=#userName", "css:finder"],
+        ["xpath=//input[@id='userName']", "xpath:attributes"],
+        ["xpath=//div[@id='userName-wrapper']/div[2]/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "Priscila Zuniga"
+    }, {
+      "id": "2ee2364b-412a-45d9-9045-42056a805659",
+      "comment": "",
+      "command": "type",
+      "target": "id=userEmail",
+      "targets": [
+        ["id=userEmail", "id"],
+        ["css=#userEmail", "css:finder"],
+        ["xpath=//input[@id='userEmail']", "xpath:attributes"],
+        ["xpath=//div[@id='userEmail-wrapper']/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div[2]/input", "xpath:position"]
+      ],
+      "value": "priscila@gmail.com"
+    }, {
+      "id": "d3e85f2f-d1c0-4a17-8401-f4961b2a3170",
+      "comment": "",
+      "command": "type",
+      "target": "id=currentAddress",
+      "targets": [
+        ["id=currentAddress", "id"],
+        ["css=#currentAddress", "css:finder"],
+        ["xpath=//textarea[@id='currentAddress']", "xpath:attributes"],
+        ["xpath=//div[@id='currentAddress-wrapper']/div[2]/textarea", "xpath:idRelative"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": "calle 1"
+    }, {
+      "id": "c615260e-e346-4ac9-8117-d4d040c598bd",
+      "comment": "",
+      "command": "type",
+      "target": "id=permanentAddress",
+      "targets": [
+        ["id=permanentAddress", "id"],
+        ["css=#permanentAddress", "css:finder"],
+        ["xpath=//textarea[@id='permanentAddress']", "xpath:attributes"],
+        ["xpath=//div[@id='permanentAddress-wrapper']/div[2]/textarea", "xpath:idRelative"],
+        ["xpath=//div[4]/div[2]/textarea", "xpath:position"]
+      ],
+      "value": "Calle 2"
+    }, {
+      "id": "ac139ab2-626d-4452-9444-ff3c83d986c9",
+      "comment": "",
+      "command": "click",
+      "target": "id=submit",
+      "targets": [
+        ["id=submit", "id"],
+        ["css=#submit", "css:finder"],
+        ["xpath=//button[@id='submit']", "xpath:attributes"],
+        ["xpath=//form[@id='userForm']/div[5]/div/button", "xpath:idRelative"],
+        ["xpath=//div/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Submit')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "a0663542-c0b1-4328-a164-295dac29b549",
+      "comment": "",
+      "command": "open",
+      "target": "/index.html",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "6ee2cd5e-c212-4df2-94ba-c9f92e3d8dc1",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["919104a1-4da3-48b7-8d80-a0ebfbf0c9d0"]
+  }],
+  "urls": ["https://validaciones.rodrigovillanueva.com.mx/", "https://demoqa.com/"],
+  "plugins": []
+}
